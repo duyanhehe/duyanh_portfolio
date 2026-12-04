@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -8,10 +8,24 @@
   <meta property="og:title" content="Tran Duy Anh — AI &amp; Software Engineer" />
   <meta property="og:description" content="First Class BSc Computer Science – Artificial Intelligence (UWE Bristol). AI, ML and full-stack projects." />
   <meta property="og:type" content="website" />
+  <meta name="color-scheme" content="dark light" />
+  <script>
+    // Apply saved theme/language before first paint to avoid a flash
+    (function () {
+      try {
+        var d = document.documentElement;
+        var t = localStorage.getItem("theme") ||
+          (window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
+        d.setAttribute("data-theme", t);
+        var l = localStorage.getItem("lang");
+        if (l === "vi" || l === "en") d.lang = l;
+      } catch (e) {}
+    })();
+  </script>
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap&subset=vietnamese" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -20,78 +34,92 @@
   <header class="nav">
     <div class="container nav-inner">
       <a href="#top" class="logo">duy<span>anh</span>.</a>
-      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
-        <span></span><span></span>
-      </button>
       <nav class="nav-links">
-        <a href="#about">About</a>
-        <a href="#education">Education</a>
-        <a href="#projects">Projects</a>
-        <a href="#skills">Skills</a>
-        <a href="#contact" class="btn btn-small">Contact</a>
+        <a href="#about" data-i18n="nav.about">About</a>
+        <a href="#education" data-i18n="nav.education">Education</a>
+        <a href="#projects" data-i18n="nav.projects">Projects</a>
+        <a href="#skills" data-i18n="nav.skills">Skills</a>
+        <a href="#contact" class="btn btn-small" data-i18n="nav.contact">Contact</a>
       </nav>
+      <div class="nav-actions">
+        <button class="icon-btn lang-toggle" type="button" aria-label="Switch language" data-i18n-aria="ui.langLabel">
+          <span data-lang="en">EN</span><span data-lang="vi">VI</span>
+        </button>
+        <button class="icon-btn theme-toggle" type="button" aria-label="Toggle dark/light theme" data-i18n-aria="ui.themeLabel">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4.5" />
+            <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" />
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" />
+          </svg>
+        </button>
+        <button class="nav-toggle" type="button" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
     </div>
   </header>
 
   <main id="top">
     <!-- HERO -->
     <section class="hero container">
-      <p class="eyebrow mono">Hi, I'm</p>
+      <p class="eyebrow mono" data-i18n="hero.eyebrow">Hi, I'm</p>
       <h1>Tran Duy Anh<span class="accent">.</span></h1>
-      <h2 class="hero-sub">I build <span class="typed" data-words='["AI-powered applications.","machine learning models.","full-stack web apps.","things that ship."]'>AI-powered applications.</span></h2>
-      <p class="hero-text">
+      <h2 class="hero-sub"><span data-i18n="hero.build">I build</span> <span class="typed">AI-powered applications.</span></h2>
+      <p class="hero-text" data-i18n-html="hero.text">
         AI &amp; software engineer with a <strong>First Class BSc (Hons) in Computer Science – Artificial Intelligence</strong>
         from the University of the West of England, Bristol. I enjoy turning ML and LLM ideas into
         real, deployable products — from RAG pipelines to full-stack platforms.
       </p>
       <div class="hero-cta">
-        <a href="#projects" class="btn">View my work</a>
+        <a href="#projects" class="btn" data-i18n="hero.cta">View my work</a>
         <a href="https://github.com/duyanhehe" target="_blank" rel="noopener" class="btn btn-ghost">GitHub ↗</a>
       </div>
       <div class="hero-badge">
-        <span class="dot"></span> Open to graduate &amp; junior AI / software roles
+        <span class="dot"></span> <span data-i18n-html="hero.badge">Open to graduate &amp; junior AI / software roles</span>
       </div>
     </section>
 
     <!-- ABOUT -->
     <section id="about" class="section container reveal">
-      <h3 class="section-title"><span class="mono">01.</span> About me</h3>
+      <h3 class="section-title"><span class="mono">01.</span> <span data-i18n="about.title">About me</span></h3>
       <div class="about-grid">
         <div class="about-text">
-          <p>
+          <p data-i18n-html="about.p1">
             I'm a recent Computer Science – Artificial Intelligence graduate from UWE Bristol, where I
             graduated with <strong>First Class Honours</strong>. My interests sit where machine learning meets
             practical software engineering: building models is fun, but getting them into the hands of users
             is what I care about most.
           </p>
-          <p>
+          <p data-i18n="about.p2">
             I've worked across the stack — LLM agents with retrieval-augmented generation, ML prediction
             models, Django and FastAPI backends, React frontends, native Android apps in Kotlin, and even
             low-level context switching in Zig and assembly.
           </p>
-          <p>
+          <p data-i18n="about.p3">
             Right now I'm deepening my knowledge of deep learning, reinforcement learning and MLOps — especially
             deploying AI models efficiently with frameworks like PyTorch and TensorFlow.
           </p>
         </div>
         <ul class="stats">
-          <li><strong>1st</strong><span>Class Honours</span></li>
-          <li><strong>10+</strong><span>Public projects</span></li>
-          <li><strong>6+</strong><span>Languages used</span></li>
+          <li><strong>1st</strong><span data-i18n="about.stat1">Class Honours</span></li>
+          <li><strong>10+</strong><span data-i18n="about.stat2">Public projects</span></li>
+          <li><strong>6+</strong><span data-i18n="about.stat3">Languages used</span></li>
         </ul>
       </div>
     </section>
 
     <!-- EDUCATION -->
     <section id="education" class="section container reveal">
-      <h3 class="section-title"><span class="mono">02.</span> Education</h3>
+      <h3 class="section-title"><span class="mono">02.</span> <span data-i18n="edu.title">Education</span></h3>
       <article class="edu-card">
         <div class="edu-icon" aria-hidden="true">🎓</div>
         <div>
-          <h4>BSc (Hons) Computer Science – Artificial Intelligence</h4>
-          <p class="edu-school">University of the West of England (UWE Bristol)</p>
-          <p class="edu-grade"><span class="pill pill-gold">First Class Honours</span></p>
-          <p class="edu-desc">
+          <h4 data-i18n="edu.degree">BSc (Hons) Computer Science – Artificial Intelligence</h4>
+          <p class="edu-school" data-i18n="edu.school">University of the West of England (UWE Bristol)</p>
+          <p class="edu-grade"><span class="pill pill-gold" data-i18n="edu.grade">First Class Honours</span></p>
+          <p class="edu-desc" data-i18n-html="edu.desc">
             Coursework and projects spanning machine learning, AI agents, distributed &amp; enterprise
             software development, mobile development and advanced systems programming.
           </p>
@@ -101,14 +129,14 @@
 
     <!-- PROJECTS -->
     <section id="projects" class="section container reveal">
-      <h3 class="section-title"><span class="mono">03.</span> Featured projects</h3>
+      <h3 class="section-title"><span class="mono">03.</span> <span data-i18n="projects.title">Featured projects</span></h3>
 
       <div class="filters" role="tablist">
-        <button class="filter active" data-filter="all">All</button>
+        <button class="filter active" data-filter="all" data-i18n="filter.all">All</button>
         <button class="filter" data-filter="ai">AI / ML</button>
         <button class="filter" data-filter="web">Web</button>
-        <button class="filter" data-filter="mobile">Mobile</button>
-        <button class="filter" data-filter="systems">Systems</button>
+        <button class="filter" data-filter="mobile" data-i18n="filter.mobile">Mobile</button>
+        <button class="filter" data-filter="systems" data-i18n="filter.systems">Systems</button>
       </div>
 
       <div class="projects-grid">
@@ -119,8 +147,8 @@
               <a href="https://github.com/duyanhehe/AI-Agent-for-Job-Seekers" target="_blank" rel="noopener" aria-label="GitHub repository">GitHub ↗</a>
             </div>
           </div>
-          <h4>AI Agent for Job Seekers</h4>
-          <p>
+          <h4 data-i18n="p.agent.title">AI Agent for Job Seekers</h4>
+          <p data-i18n="p.agent.desc">
             An intelligent job-application assistant powered by LLMs and RAG. It parses uploaded CVs, runs
             semantic search over a job database, analyses job fit, runs mock interviews with AI feedback and
             generates tailored cover letters — with guardrails, JWT auth and Redis caching.
@@ -138,7 +166,7 @@
             </div>
           </div>
           <h4>Bristol Regional Food Network</h4>
-          <p>
+          <p data-i18n="p.food.desc">
             A multi-vendor food marketplace (group project) modelled on BPMN workflows: ordering, Stripe
             payments, logistics tracking and producer settlement. Includes an AI engine with a local-LLM
             chatbot, product grading and recommendations, plus allergen management.
@@ -155,8 +183,8 @@
               <a href="https://github.com/duyanhehe/epl_match_prediction" target="_blank" rel="noopener" aria-label="GitHub repository">GitHub ↗</a>
             </div>
           </div>
-          <h4>Premier League Match Predictor</h4>
-          <p>
+          <h4 data-i18n="p.epl.title">Premier League Match Predictor</h4>
+          <p data-i18n="p.epl.desc">
             A machine learning desktop app that predicts EPL match outcomes from historical data — showing
             win/draw probabilities, predicted match stats, live standings and a predicted-vs-actual goals plot.
           </p>
@@ -172,8 +200,8 @@
               <a href="https://github.com/duyanhehe/mobile-shopping-app" target="_blank" rel="noopener" aria-label="GitHub repository">GitHub ↗</a>
             </div>
           </div>
-          <h4>Mobile Shopping App</h4>
-          <p>
+          <h4 data-i18n="p.mobile.title">Mobile Shopping App</h4>
+          <p data-i18n="p.mobile.desc">
             A native Android shopping app with product browsing, cart and checkout flows, built with a
             modern declarative UI.
           </p>
@@ -190,7 +218,7 @@
             </div>
           </div>
           <h4>Cooperative Fiber Runtime</h4>
-          <p>
+          <p data-i18n="p.fiber.desc">
             Low-level user-space context switching from scratch: capturing and restoring CPU context, custom
             stacks with SysV ABI alignment and red-zone handling, and a cooperative fiber scheduler with yielding.
           </p>
@@ -206,8 +234,8 @@
               <a href="https://github.com/duyanhehe/fastAPI-dify-tool" target="_blank" rel="noopener" aria-label="GitHub repository">GitHub ↗</a>
             </div>
           </div>
-          <h4>FastAPI Tools for Dify</h4>
-          <p>
+          <h4 data-i18n="p.dify.title">FastAPI Tools for Dify</h4>
+          <p data-i18n="p.dify.desc">
             A production-style FastAPI template for exposing custom tools to Dify LLM workflows, with a layered
             architecture (DAO, repositories, services), Swagger docs and Dockerised dev setup.
           </p>
@@ -223,8 +251,8 @@
               <a href="https://github.com/duyanhehe/hotel_project" target="_blank" rel="noopener" aria-label="GitHub repository">GitHub ↗</a>
             </div>
           </div>
-          <h4>Hotel Booking System</h4>
-          <p>
+          <h4 data-i18n="p.hotel.title">Hotel Booking System</h4>
+          <p data-i18n="p.hotel.desc">
             A team-built hotel booking web app with user accounts, room booking and an admin dashboard with
             role-based access backed by a MySQL database.
           </p>
@@ -235,22 +263,22 @@
       </div>
 
       <p class="more">
-        More on <a href="https://github.com/duyanhehe" target="_blank" rel="noopener">github.com/duyanhehe ↗</a>
+        <span data-i18n="projects.more">More on</span> <a href="https://github.com/duyanhehe" target="_blank" rel="noopener">github.com/duyanhehe ↗</a>
       </p>
     </section>
 
     <!-- SKILLS -->
     <section id="skills" class="section container reveal">
-      <h3 class="section-title"><span class="mono">04.</span> Skills &amp; tools</h3>
+      <h3 class="section-title"><span class="mono">04.</span> <span data-i18n-html="skills.title">Skills &amp; tools</span></h3>
       <div class="skills-grid">
         <div class="skill-group">
-          <h4>AI &amp; Machine Learning</h4>
+          <h4 data-i18n-html="skills.ai">AI &amp; Machine Learning</h4>
           <ul class="tags">
             <li>PyTorch</li><li>TensorFlow</li><li>scikit-learn</li><li>NumPy</li><li>pandas</li><li>SciPy</li><li>Matplotlib</li><li>LLMs &amp; RAG</li><li>Gemini API</li><li>Ollama</li>
           </ul>
         </div>
         <div class="skill-group">
-          <h4>Languages</h4>
+          <h4 data-i18n="skills.lang">Languages</h4>
           <ul class="tags">
             <li>Python</li><li>JavaScript</li><li>Kotlin</li><li>C</li><li>Zig</li><li>SQL</li><li>HTML / CSS</li>
           </ul>
@@ -262,7 +290,7 @@
           </ul>
         </div>
         <div class="skill-group">
-          <h4>Data, DevOps &amp; Cloud</h4>
+          <h4 data-i18n-html="skills.devops">Data, DevOps &amp; Cloud</h4>
           <ul class="tags">
             <li>Docker</li><li>Nginx</li><li>Gunicorn</li><li>AWS</li><li>MySQL</li><li>Redis</li><li>Git</li><li>Vercel</li>
           </ul>
@@ -272,12 +300,12 @@
 
     <!-- CONTACT -->
     <section id="contact" class="section container contact reveal">
-      <h3 class="section-title center"><span class="mono">05.</span> Get in touch</h3>
-      <p>
+      <h3 class="section-title center"><span class="mono">05.</span> <span data-i18n="contact.title">Get in touch</span></h3>
+      <p data-i18n="contact.text">
         I'm currently looking for opportunities in AI and software engineering. Whether you have a role,
         a project idea or just want to say hi — my inbox is open.
       </p>
-      <a href="mailto:duyanhex@gmail.com" class="btn btn-large">Say hello</a>
+      <a href="mailto:duyanhex@gmail.com" class="btn btn-large" data-i18n="contact.cta">Say hello</a>
       <div class="socials">
         <a href="https://github.com/duyanhehe" target="_blank" rel="noopener">GitHub</a>
         <a href="https://facebook.com/duyanhehe" target="_blank" rel="noopener">Facebook</a>
@@ -290,6 +318,7 @@
     <p class="mono">© <span id="year"></span> Tran Duy Anh</p>
   </footer>
 
+  <script src="i18n.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
