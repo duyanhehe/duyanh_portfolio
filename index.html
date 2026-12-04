@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tran Duy Anh — AI &amp; Software Engineer</title>
+  <meta name="description" content="Portfolio of Tran Duy Anh, BSc (Hons) Computer Science – Artificial Intelligence, First Class, UWE Bristol. AI, machine learning and full-stack projects." />
+  <meta property="og:title" content="Tran Duy Anh — AI &amp; Software Engineer" />
+  <meta property="og:description" content="First Class BSc Computer Science – Artificial Intelligence (UWE Bristol). AI, ML and full-stack projects." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#top" class="logo">duy<span>anh</span>.</a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+      <nav class="nav-links">
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact" class="btn btn-small">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero container">
+      <p class="eyebrow mono">Hi, I'm</p>
+      <h1>Tran Duy Anh<span class="accent">.</span></h1>
+      <h2 class="hero-sub">I build <span class="typed" data-words='["AI-powered applications.","machine learning models.","full-stack web apps.","things that ship."]'>AI-powered applications.</span></h2>
+      <p class="hero-text">
+        AI &amp; software engineer with a <strong>First Class BSc (Hons) in Computer Science – Artificial Intelligence</strong>
+        from the University of the West of England, Bristol. I enjoy turning ML and LLM ideas into
+        real, deployable products — from RAG pipelines to full-stack platforms.
+      </p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn">View my work</a>
+        <a href="https://github.com/duyanhehe" target="_blank" rel="noopener" class="btn btn-ghost">GitHub ↗</a>
+      </div>
+      <div class="hero-badge">
+        <span class="dot"></span> Open to graduate &amp; junior AI / software roles
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section container reveal">
+      <h3 class="section-title"><span class="mono">01.</span> About me</h3>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            I'm a recent Computer Science – Artificial Intelligence graduate from UWE Bristol, where I
+            graduated with <strong>First Class Honours</strong>. My interests sit where machine learning meets
+            practical software engineering: building models is fun, but getting them into the hands of users
+            is what I care about most.
+          </p>
+          <p>
+            I've worked across the stack — LLM agents with retrieval-augmented generation, ML prediction
+            models, Django and FastAPI backends, React frontends, native Android apps in Kotlin, and even
+            low-level context switching in Zig and assembly.
+          </p>
+          <p>
+            Right now I'm deepening my knowledge of deep learning, reinforcement learning and MLOps — especially
+            deploying AI models efficiently with frameworks like PyTorch and TensorFlow.
+          </p>
+        </div>
+        <ul class="stats">
+          <li><strong>1st</strong><span>Class Honours</span></li>
+          <li><strong>10+</strong><span>Public projects</span></li>
+          <li><strong>6+</strong><span>Languages used</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="section container reveal">
+      <h3 class="section-title"><span class="mono">02.</span> Education</h3>
+      <article class="edu-card">
+        <div class="edu-icon" aria-hidden="true">🎓</div>
+        <div>
+          <h4>BSc (Hons) Computer Science – Artificial Intelligence</h4>
+          <p class="edu-school">University of the West of England (UWE Bristol)</p>
+          <p class="edu-grade"><span class="pill pill-gold">First Class Honours</span></p>
+          <p class="edu-desc">
+            Coursework and projects spanning machine learning, AI agents, distributed &amp; enterprise
+            software development, mobile development and advanced systems programming.
+          </p>
+        </div>
+      </article>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section container reveal">
+      <h3 class="section-title"><span class="mono">03.</span> Featured projects</h3>
+
+      <div class="filters" role="tablist">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="ai">AI / ML</button>
+        <button class="filter" data-filter="web">Web</button>
+        <button class="filter" data-filter="mobile">Mobile</button>
+        <button class="filter" data-filter="systems">Systems</button>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project featured" data-tags="ai web">
+          <div class="project-top">
+            <span class="project-icon">🤖</span>
+            <div class="project-links">
+              <a href="https://github.com/duyanhehe/AI-Agent-for-Job-Seekers" target="_blank" rel="noopener" aria-label="GitHub repository">GitHub ↗</a>
+            </div>
+          </div>
+          <h4>AI Agent for Job Seekers</h4>
+          <p>
+            An intelligent job-application assistant powered by LLMs and RAG. It parses uploaded CVs, runs
+            semantic search over a job database, analyses job fit, runs mock interviews with AI feedback and
+            generates tailored cover letters — with guardrails, JWT auth and Redis caching.
+          </p>
+          <ul class="tags">
+            <li>FastAPI</li><li>React</li><li>Gemini</li><li>RAG</li><li>Redis</li><li>Docker</li><li>Nginx</li><li>Pytest</li>
+          </ul>
+        </article>
+
+        <article class="project featured" data-tags="ai web">
+          <div class="project-top">
+            <span class="project-icon">🥕</span>
+            <div class="project-links">
+              <a href="https://github.com/duyanhehe/DESD_Group3" target="_blank" rel="noopener" aria-label="GitHub repository">GitHub ↗</a>
+            </div>
+          </div>
+          <h4>Bristol Regional Food Network</h4>
+          <p>
+            A multi-vendor food marketplace (group project) modelled on BPMN workflows: ordering, Stripe
+            payments, logistics tracking and producer settlement. Includes an AI engine with a local-LLM
+            chatbot, product grading and recommendations, plus allergen management.
+          </p>
+          <ul class="tags">
+            <li>Django</li><li>Stripe</li><li>Ollama</li><li>LLM</li><li>Recommender</li><li>Docker</li>
+          </ul>
+        </article>
+
+        <article class="project" data-tags="ai">
+          <div class="project-top">
+            <span class="project-icon">⚽</span>
+            <div class="project-links">
+              <a href="https://github.com/duyanhehe/epl_match_prediction" target="_blank" rel="noopener" aria-label="GitHub repository">GitHub ↗</a>
+            </div>
+          </div>
+          <h4>Premier League Match Predictor</h4>
+          <p>
+            A machine learning desktop app that predicts EPL match outcomes from historical data — showing
+            win/draw probabilities, predicted match stats, live standings and a predicted-vs-actual goals plot.
+          </p>
+          <ul class="tags">
+            <li>Python</li><li>scikit-learn</li><li>pandas</li><li>Matplotlib</li><li>CustomTkinter</li>
+          </ul>
+        </article>
+
+        <article class="project" data-tags="web">
+          <div class="project-top">
+            <span class="project-icon">👓</span>
+            <div class="project-links">
+              <a href="https://the-raison-web.vercel.app" target="_blank" rel="noopener" aria-label="Live demo">Live ↗</a>
+              <a href="https://github.com/duyanhehe/TheRaisonWeb" target="_blank" rel="noopener" aria-label="GitHub repository">GitHub ↗</a>
+            </div>
+          </div>
+          <h4>TheRaison — Eyewear Storefront</h4>
+          <p>
+            A fast, responsive commercial storefront for a glasses brand, built as a static React app and
+            deployed on Vercel.
+          </p>
+          <ul class="tags">
+            <li>React</li><li>Vite</li><li>Tailwind CSS v4</li><li>Vercel</li>
+          </ul>
+        </article>
+
+        <article class="project" data-tags="mobile">
+          <div class="project-top">
+            <span class="project-icon">🛒</span>
+            <div class="project-links">
+              <a href="https://github.com/duyanhehe/mobile-shopping-app" target="_blank" rel="noopener" aria-label="GitHub repository">GitHub ↗</a>
+            </div>
+          </div>
+          <h4>Mobile Shopping App</h4>
+          <p>
+            A native Android shopping app with product browsing, cart and checkout flows, built with a
+            modern declarative UI.
+          </p>
+          <ul class="tags">
+            <li>Kotlin</li><li>Jetpack Compose</li><li>Android</li>
+          </ul>
+        </article>
+
+        <article class="project" data-tags="systems">
+          <div class="project-top">
+            <span class="project-icon">🧵</span>
+            <div class="project-links">
+              <a href="https://github.com/duyanhehe/23085483_asp_taskb" target="_blank" rel="noopener" aria-label="GitHub repository">GitHub ↗</a>
+            </div>
+          </div>
+          <h4>Cooperative Fiber Runtime</h4>
+          <p>
+            Low-level user-space context switching from scratch: capturing and restoring CPU context, custom
+            stacks with SysV ABI alignment and red-zone handling, and a cooperative fiber scheduler with yielding.
+          </p>
+          <ul class="tags">
+            <li>Zig</li><li>x86-64 Assembly</li><li>C</li><li>SysV ABI</li>
+          </ul>
+        </article>
+
+        <article class="project" data-tags="ai web">
+          <div class="project-top">
+            <span class="project-icon">🧩</span>
+            <div class="project-links">
+              <a href="https://github.com/duyanhehe/fastAPI-dify-tool" target="_blank" rel="noopener" aria-label="GitHub repository">GitHub ↗</a>
+            </div>
+          </div>
+          <h4>FastAPI Tools for Dify</h4>
+          <p>
+            A production-style FastAPI template for exposing custom tools to Dify LLM workflows, with a layered
+            architecture (DAO, repositories, services), Swagger docs and Dockerised dev setup.
+          </p>
+          <ul class="tags">
+            <li>FastAPI</li><li>Poetry</li><li>Docker</li><li>LLM tooling</li>
+          </ul>
+        </article>
+
+        <article class="project" data-tags="web">
+          <div class="project-top">
+            <span class="project-icon">🏨</span>
+            <div class="project-links">
+              <a href="https://github.com/duyanhehe/hotel_project" target="_blank" rel="noopener" aria-label="GitHub repository">GitHub ↗</a>
+            </div>
+          </div>
+          <h4>Hotel Booking System</h4>
+          <p>
+            A team-built hotel booking web app with user accounts, room booking and an admin dashboard with
+            role-based access backed by a MySQL database.
+          </p>
+          <ul class="tags">
+            <li>Python</li><li>Flask</li><li>MySQL</li><li>JavaScript</li>
+          </ul>
+        </article>
+      </div>
+
+      <p class="more">
+        More on <a href="https://github.com/duyanhehe" target="_blank" rel="noopener">github.com/duyanhehe ↗</a>
+      </p>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section container reveal">
+      <h3 class="section-title"><span class="mono">04.</span> Skills &amp; tools</h3>
+      <div class="skills-grid">
+        <div class="skill-group">
+          <h4>AI &amp; Machine Learning</h4>
+          <ul class="tags">
+            <li>PyTorch</li><li>TensorFlow</li><li>scikit-learn</li><li>NumPy</li><li>pandas</li><li>SciPy</li><li>Matplotlib</li><li>LLMs &amp; RAG</li><li>Gemini API</li><li>Ollama</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h4>Languages</h4>
+          <ul class="tags">
+            <li>Python</li><li>JavaScript</li><li>Kotlin</li><li>C</li><li>Zig</li><li>SQL</li><li>HTML / CSS</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h4>Web &amp; Backend</h4>
+          <ul class="tags">
+            <li>FastAPI</li><li>Django</li><li>Flask</li><li>React</li><li>Vite</li><li>Tailwind CSS</li><li>REST APIs</li><li>JWT Auth</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h4>Data, DevOps &amp; Cloud</h4>
+          <ul class="tags">
+            <li>Docker</li><li>Nginx</li><li>Gunicorn</li><li>AWS</li><li>MySQL</li><li>Redis</li><li>Git</li><li>Vercel</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section container contact reveal">
+      <h3 class="section-title center"><span class="mono">05.</span> Get in touch</h3>
+      <p>
+        I'm currently looking for opportunities in AI and software engineering. Whether you have a role,
+        a project idea or just want to say hi — my inbox is open.
+      </p>
+      <a href="mailto:duyanhex@gmail.com" class="btn btn-large">Say hello</a>
+      <div class="socials">
+        <a href="https://github.com/duyanhehe" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://facebook.com/duyanhehe" target="_blank" rel="noopener">Facebook</a>
+        <a href="mailto:duyanhex@gmail.com">Email</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="mono">© <span id="year"></span> Tran Duy Anh</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
