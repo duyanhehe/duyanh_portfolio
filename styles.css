@@ -113,6 +113,13 @@ strong { color: var(--text); font-weight: 600; }
 .nav-links a:not(.btn):hover { color: var(--accent); }
 
 .nav-actions { display: flex; align-items: center; gap: 0.5rem; }
+
+/* Desktop: logo left, links centred, toggles right */
+@media (min-width: 761px) {
+  .nav-inner { display: grid; grid-template-columns: 1fr auto 1fr; }
+  .logo { justify-self: start; margin-right: 0; }
+  .nav-actions { justify-self: end; }
+}
 .icon-btn {
   display: inline-flex;
   align-items: center;
