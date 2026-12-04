@@ -106,6 +106,5 @@ window.I18N = {
     "contact.text":
       "Tôi đang tìm kiếm cơ hội trong lĩnh vực AI và kỹ thuật phần mềm. Dù bạn có vị trí tuyển dụng, ý tưởng dự án " +
       "hay chỉ muốn chào hỏi — hãy liên hệ với tôi nhé.",
-    "contact.cta": "Gửi lời chào",
   },
 };
