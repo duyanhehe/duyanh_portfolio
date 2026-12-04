@@ -264,6 +264,38 @@ html[lang="vi"] .lang-toggle [data-lang="vi"] { background: var(--accent); color
 }
 .stats span { color: var(--muted); }
 
+/* EXPERIENCE */
+.timeline { list-style: none; margin: 0; padding: 0 0 0 1.6rem; position: relative; display: grid; gap: 1.4rem; }
+.timeline::before { content: ""; position: absolute; left: 0.35rem; top: 0.5rem; bottom: 0.5rem; width: 2px; background: var(--border); }
+.timeline-item { position: relative; }
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  left: -1.6rem;
+  top: 1.9rem;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 0 4px var(--bg);
+}
+.exp-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.6rem;
+  transition: border-color 0.25s, background 0.25s;
+}
+.exp-card:hover { border-color: var(--accent-hover); background: var(--bg-card-hover); }
+.exp-head { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; margin-bottom: 1rem; }
+.exp-head h4 { margin: 0 0 0.2rem; font-size: 1.2rem; }
+.exp-company { margin: 0; color: var(--accent-2); font-weight: 500; display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap; }
+.exp-meta { margin: 0; color: var(--muted); font-size: 0.8rem; text-align: right; line-height: 1.6; }
+.exp-points { margin: 0 0 1.2rem; padding-left: 1.1rem; color: var(--muted); }
+.exp-points li { margin-bottom: 0.35rem; }
+.exp-points li::marker { color: var(--accent); }
+.pill-soft { background: var(--accent-soft); color: var(--accent); border: 1px solid var(--accent-line); font-size: 0.72rem; padding: 0.15rem 0.6rem; }
+
 /* EDUCATION */
 .edu-card {
   display: flex;
@@ -407,6 +439,8 @@ html[lang="vi"] .lang-toggle [data-lang="vi"] { background: var(--accent); color
   .nav-links.open { transform: none; }
   .about-grid { grid-template-columns: 1fr; gap: 2rem; }
   .edu-card { flex-direction: column; gap: 1rem; padding: 1.5rem; }
+  .exp-card { padding: 1.3rem; }
+  .exp-meta { text-align: left; }
   .projects-grid { grid-template-columns: 1fr; }
 }
 

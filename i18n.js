@@ -27,6 +27,7 @@ window.I18N = {
     "ui.themeLabel": "Chuyển giao diện sáng/tối",
 
     "nav.about": "Giới thiệu",
+    "nav.experience": "Kinh nghiệm",
     "nav.education": "Học vấn",
     "nav.projects": "Dự án",
     "nav.skills": "Kỹ năng",
@@ -47,13 +48,30 @@ window.I18N = {
       "Tôi quan tâm đến điểm giao giữa học máy và kỹ thuật phần mềm thực tiễn: xây dựng mô hình rất thú vị, " +
       "nhưng điều tôi quan tâm nhất là đưa chúng đến tay người dùng.",
     "about.p2":
-      "Tôi đã làm việc trên toàn bộ stack — tác tử LLM với RAG (retrieval-augmented generation), mô hình dự đoán bằng học máy, " +
-      "backend Django và FastAPI, frontend React, ứng dụng Android native bằng Kotlin, và cả chuyển ngữ cảnh cấp thấp bằng Zig và assembly.",
+      "Tôi đã có kinh nghiệm thực tế qua hai kỳ thực tập tại Hà Nội: thực tập sinh AI Engineer, xây dựng các workflow AI tạo sinh " +
+      "với LangChain, Dify và OpenAI API trên backend FastAPI; và thực tập sinh Frontend Developer, xây dựng giao diện React responsive.",
+    "about.p2b":
+      "Ngoài ra, tôi đã làm việc trên toàn bộ stack — tác tử LLM với RAG (retrieval-augmented generation), mô hình dự đoán bằng học máy, " +
+      "backend Django, ứng dụng Android native bằng Kotlin, và cả chuyển ngữ cảnh cấp thấp bằng Zig và assembly.",
     "about.p3":
       "Hiện tại tôi đang đào sâu về học sâu, học tăng cường và MLOps — đặc biệt là triển khai mô hình AI hiệu quả với PyTorch và TensorFlow.",
     "about.stat1": "Bằng hạng Nhất",
     "about.stat2": "Dự án công khai",
-    "about.stat3": "Ngôn ngữ lập trình",
+    "about.stat3": "Kỳ thực tập",
+
+    "exp.title": "Kinh nghiệm",
+    "exp.intern": "Thực tập",
+    "exp.location": "Hà Nội, Việt Nam · Tại văn phòng",
+    "exp.ai.role": "Kỹ sư Trí tuệ Nhân tạo",
+    "exp.ai.date": "12/2023 – 03/2024 · 4 tháng",
+    "exp.ai.p1": "Tham gia các dự án tạo video và AI tạo sinh để tự động viết kịch bản.",
+    "exp.ai.p2": "Thiết kế các workflow dựa trên LLM với LangChain và Dify, tích hợp OpenAI API để tạo nội dung.",
+    "exp.ai.p3": "Xây dựng dịch vụ backend bằng FastAPI và làm prototype các ứng dụng AI cho giải pháp nội dung tự động.",
+    "exp.fe.role": "Lập trình viên Frontend",
+    "exp.fe.date": "09/2023 – 12/2023 · 4 tháng",
+    "exp.fe.p1": "Xây dựng và cải thiện giao diện web bằng React, Redux và Ant Design.",
+    "exp.fe.p2": "Tập trung vào thiết kế responsive, thân thiện với người dùng và tối ưu hiệu năng frontend.",
+    "exp.fe.p3": "Phối hợp chặt chẽ với nhóm để phát triển các tính năng mới.",
 
     "edu.title": "Học vấn",
     "edu.degree": "Cử nhân (Hons) Khoa học Máy tính – Trí tuệ Nhân tạo",

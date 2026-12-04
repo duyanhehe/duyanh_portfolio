@@ -36,6 +36,7 @@
       <a href="#top" class="logo">duy<span>anh</span>.</a>
       <nav class="nav-links">
         <a href="#about" data-i18n="nav.about">About</a>
+        <a href="#experience" data-i18n="nav.experience">Experience</a>
         <a href="#education" data-i18n="nav.education">Education</a>
         <a href="#projects" data-i18n="nav.projects">Projects</a>
         <a href="#skills" data-i18n="nav.skills">Skills</a>
@@ -93,9 +94,14 @@
             is what I care about most.
           </p>
           <p data-i18n="about.p2">
-            I've worked across the stack — LLM agents with retrieval-augmented generation, ML prediction
-            models, Django and FastAPI backends, React frontends, native Android apps in Kotlin, and even
-            low-level context switching in Zig and assembly.
+            I've gained hands-on industry experience through two internships in Hanoi: as an AI Engineer
+            Intern building generative-AI workflows with LangChain, Dify and the OpenAI API on a FastAPI
+            backend, and as a Frontend Developer Intern building responsive React interfaces.
+          </p>
+          <p data-i18n="about.p2b">
+            Beyond that, I've worked across the stack — LLM agents with retrieval-augmented generation, ML
+            prediction models, Django backends, native Android apps in Kotlin, and even low-level context
+            switching in Zig and assembly.
           </p>
           <p data-i18n="about.p3">
             Right now I'm deepening my knowledge of deep learning, reinforcement learning and MLOps — especially
@@ -105,14 +111,65 @@
         <ul class="stats">
           <li><strong>1st</strong><span data-i18n="about.stat1">Class Honours</span></li>
           <li><strong>10+</strong><span data-i18n="about.stat2">Public projects</span></li>
-          <li><strong>6+</strong><span data-i18n="about.stat3">Languages used</span></li>
+          <li><strong>2</strong><span data-i18n="about.stat3">Internships</span></li>
         </ul>
       </div>
     </section>
 
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section container reveal">
+      <h3 class="section-title"><span class="mono">02.</span> <span data-i18n="exp.title">Experience</span></h3>
+      <ol class="timeline">
+        <li class="timeline-item">
+          <article class="exp-card">
+            <header class="exp-head">
+              <div>
+                <h4 data-i18n="exp.ai.role">Artificial Intelligence Engineer</h4>
+                <p class="exp-company">Authentic Education Hub <span class="pill pill-soft" data-i18n="exp.intern">Internship</span></p>
+              </div>
+              <p class="exp-meta mono">
+                <span data-i18n="exp.ai.date">Dec 2023 – Mar 2024 · 4 mos</span><br />
+                <span data-i18n="exp.location">Hanoi, Vietnam · On-site</span>
+              </p>
+            </header>
+            <ul class="exp-points">
+              <li data-i18n="exp.ai.p1">Worked on video generation and generative-AI projects for automated script creation.</li>
+              <li data-i18n="exp.ai.p2">Designed LLM-based workflows with LangChain and Dify, integrating the OpenAI API for content generation.</li>
+              <li data-i18n="exp.ai.p3">Built backend services with FastAPI and prototyped AI-driven applications for automated content solutions.</li>
+            </ul>
+            <ul class="tags">
+              <li>Python</li><li>FastAPI</li><li>LangChain</li><li>Dify</li><li>OpenAI API</li><li>Generative AI</li>
+            </ul>
+          </article>
+        </li>
+        <li class="timeline-item">
+          <article class="exp-card">
+            <header class="exp-head">
+              <div>
+                <h4 data-i18n="exp.fe.role">Frontend Developer</h4>
+                <p class="exp-company">VietED <span class="pill pill-soft" data-i18n="exp.intern">Internship</span></p>
+              </div>
+              <p class="exp-meta mono">
+                <span data-i18n="exp.fe.date">Sep 2023 – Dec 2023 · 4 mos</span><br />
+                <span data-i18n="exp.location">Hanoi, Vietnam · On-site</span>
+              </p>
+            </header>
+            <ul class="exp-points">
+              <li data-i18n="exp.fe.p1">Built and improved web interfaces using React, Redux and Ant Design.</li>
+              <li data-i18n="exp.fe.p2">Focused on responsive, user-friendly designs and front-end performance optimisation.</li>
+              <li data-i18n="exp.fe.p3">Worked closely with the team to deliver new features.</li>
+            </ul>
+            <ul class="tags">
+              <li>React</li><li>Redux</li><li>Ant Design</li><li>JavaScript</li>
+            </ul>
+          </article>
+        </li>
+      </ol>
+    </section>
+
     <!-- EDUCATION -->
     <section id="education" class="section container reveal">
-      <h3 class="section-title"><span class="mono">02.</span> <span data-i18n="edu.title">Education</span></h3>
+      <h3 class="section-title"><span class="mono">03.</span> <span data-i18n="edu.title">Education</span></h3>
       <article class="edu-card">
         <div class="edu-icon" aria-hidden="true">🎓</div>
         <div>
@@ -129,7 +186,7 @@
 
     <!-- PROJECTS -->
     <section id="projects" class="section container reveal">
-      <h3 class="section-title"><span class="mono">03.</span> <span data-i18n="projects.title">Featured projects</span></h3>
+      <h3 class="section-title"><span class="mono">04.</span> <span data-i18n="projects.title">Featured projects</span></h3>
 
       <div class="filters" role="tablist">
         <button class="filter active" data-filter="all" data-i18n="filter.all">All</button>
@@ -269,12 +326,12 @@
 
     <!-- SKILLS -->
     <section id="skills" class="section container reveal">
-      <h3 class="section-title"><span class="mono">04.</span> <span data-i18n-html="skills.title">Skills &amp; tools</span></h3>
+      <h3 class="section-title"><span class="mono">05.</span> <span data-i18n-html="skills.title">Skills &amp; tools</span></h3>
       <div class="skills-grid">
         <div class="skill-group">
           <h4 data-i18n-html="skills.ai">AI &amp; Machine Learning</h4>
           <ul class="tags">
-            <li>PyTorch</li><li>TensorFlow</li><li>scikit-learn</li><li>NumPy</li><li>pandas</li><li>SciPy</li><li>Matplotlib</li><li>LLMs &amp; RAG</li><li>Gemini API</li><li>Ollama</li>
+            <li>PyTorch</li><li>TensorFlow</li><li>scikit-learn</li><li>NumPy</li><li>pandas</li><li>SciPy</li><li>Matplotlib</li><li>LLMs &amp; RAG</li><li>Gemini API</li><li>OpenAI API</li><li>LangChain</li><li>Dify</li><li>Ollama</li>
           </ul>
         </div>
         <div class="skill-group">
@@ -286,7 +343,7 @@
         <div class="skill-group">
           <h4>Web &amp; Backend</h4>
           <ul class="tags">
-            <li>FastAPI</li><li>Django</li><li>Flask</li><li>React</li><li>Vite</li><li>Tailwind CSS</li><li>REST APIs</li><li>JWT Auth</li>
+            <li>FastAPI</li><li>Django</li><li>Flask</li><li>React</li><li>Redux</li><li>Ant Design</li><li>Vite</li><li>Tailwind CSS</li><li>REST APIs</li><li>JWT Auth</li>
           </ul>
         </div>
         <div class="skill-group">
@@ -300,7 +357,7 @@
 
     <!-- CONTACT -->
     <section id="contact" class="section container contact reveal">
-      <h3 class="section-title center"><span class="mono">05.</span> <span data-i18n="contact.title">Get in touch</span></h3>
+      <h3 class="section-title center"><span class="mono">06.</span> <span data-i18n="contact.title">Get in touch</span></h3>
       <p data-i18n="contact.text">
         I'm currently looking for opportunities in AI and software engineering. Whether you have a role,
         a project idea or just want to say hi — my inbox is open.
